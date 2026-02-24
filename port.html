@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tehreem Zahid | AI Researcher</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #0f172a;
+            color: white;
+        }
+
+        /* NAVBAR */
+        header {
+            position: sticky;
+            top: 0;
+            background: rgba(15,23,42,0.95);
+            backdrop-filter: blur(10px);
+            padding: 20px 80px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+        }
+
+            header h1 {
+                color: #38bdf8;
+            }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 500;
+            position: relative;
+            padding-bottom: 5px;
+        }
+
+            nav a::after {
+                content: '';
+                position: absolute;
+                left: 0;
+                bottom: 0;
+                width: 0%;
+                height: 2px;
+                background: #38bdf8;
+                transition: 0.3s;
+            }
+
+            nav a:hover::after {
+                width: 100%;
+            }
+
+        /* HERO */
+        .hero {
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(to right,#0f172a,#1e293b);
+            padding: 0 20px;
+        }
+
+            .hero h2 {
+                font-size: 55px;
+                margin-bottom: 20px;
+                background: linear-gradient(90deg,#38bdf8,#06b6d4);
+                -webkit-background-clip: text;
+                color: transparent;
+            }
+
+            .hero p {
+                font-size: 20px;
+                color: #cbd5e1;
+                max-width: 700px;
+            }
+
+        /* SECTION */
+        section {
+            padding: 100px 80px;
+        }
+
+        .section-title {
+            font-size: 35px;
+            margin-bottom: 50px;
+            color: #38bdf8;
+            text-align: center;
+        }
+
+        /* GRID */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+            gap: 30px;
+        }
+
+        /* CARD */
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 15px;
+            transition: 0.3s;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+        }
+
+            .card:hover {
+                transform: translateY(-10px);
+                box-shadow: 0 10px 30px rgba(56,189,248,0.3);
+            }
+
+            .card img {
+                width: 100%;
+                border-radius: 10px;
+                margin-bottom: 15px;
+            }
+
+        /* SKILLS */
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .skill {
+            background: #38bdf8;
+            color: #0f172a;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: #0f172a;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Tehreem Zahid</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#research">Research Publications</a>
+            <a href="#about">About Me</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <h2>AI Researcher & Data Scientist</h2>
+        <p>MPhil Computer Science | LLM Research | Machine Learning | Healthcare AI | Datascience </p>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <h2 class="section-title">My Projects</h2>
+        <div class="grid">
+
+            <div class="card">
+                <img src="4.jpg">
+                <h3>Multiclass Disease Prediction using LLM</h3>
+                <p>Transformer-based fine-tuned LLM model for predicting multiple diseases from clinical text data.</p>
+            </div>
+
+            <div class="card">
+                <img src="heart.jpg">
+                <h3>Heart Disease Prediction</h3>
+                <p>Built ML models and React-based healthcare web application for real-time heart risk prediction.</p>
+            </div>
+
+            <div class="card">
+                <img src="1.jpg">
+                <h3>Credit Card Fraud Detection</h3>
+                <p>Explainable ML models for fraud detection using supervised learning and feature engineering.</p>
+            </div>
+
+            <div class="card">
+                <img src="3.jpg">
+                <h3>Fake News Detection using LLM</h3>
+                <p>Fine-tuned DistilBERT model for detecting fake vs real news using NLP techniques.</p>
+            </div>
+
+            <div class="card">
+                <img src="dia.jpg">
+                <h3>Diabetes Detection (XGBoost + ANN)</h3>
+                <p>Predictive modeling system for early diabetes detection using advanced ML algorithms.</p>
+            </div>
+
+            <div class="card">
+                <img src="2.jpg">
+                <h3>Loan Borrower Prediction</h3>
+                <p>Decision Tree and Random Forest model to predict loan approval status.</p>
+            </div>
+
+            <div class="card">
+                <img src="mushroom.jpg">
+                <h3>Mushroom Classification</h3>
+                <p>ML and deep learning models to classify edible vs poisonous mushrooms.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-list">
+
+            <div class="skill">Python</div>
+            <div class="skill">Machine Learning</div>
+            <div class="skill">Deep Learning</div>
+            <div class="skill">NLP</div>
+            <div class="skill">PyTorch</div>
+            <div class="skill">TensorFlow</div>
+            <div class="skill">Scikit-Learn</div>
+            <div class="skill">React</div>
+            <div class="skill">MySQL and NOSQL</div>
+            <div class="skill">Research Paper Writing</div>
+            <div class="skill">Transformers</div>
+            <div class="skill"> Customize Dataset</div>
+            <div class="skill"> Data Visualization</div>
+            <div class="skill"> Data Analysis</div>
+
+        </div>
+    </section>
+
+    <!-- RESEARCH -->
+    <section id="research">
+        <h2 class="section-title">Research Publications</h2>
+        <div class="grid">
+
+            <div class="card">
+                <h3>Human Activity Recognition Using ML</h3>
+                <p>International Journal of Computer Science and Telecommunications (2024)</p>
+            </div>
+
+            <div class="card">
+                <h3>Fraud Detection in Credit Cards</h3>
+                <p>International Journal of Computer Science and Telecommunications (2024)</p>
+            </div>
+
+            <div class="card">
+                <h3>Intelligent Agents for Fraud Detection</h3>
+                <p>Comprehensive Review Paper</p>
+            </div>
+
+            <div class="card">
+                <h3>Fake News Detection Using Deep Learning</h3>
+                <p>Comprehensive Review on NLP-based Systems</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <p style="text-align:center;max-width:800px;margin:auto;color:#cbd5e1;">
+            I am an AI Researcher and Data Scientist currently done MPhil in Computer Science at UET Lahore. My work focuses on Large Language Models (LLMs), healthcare AI, fraud detection, and explainable machine learning. I have contributed to multiple research publications and developed intelligent systems that bridge research and real-world applications.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Tehreem Zahid | AI Researcher | Lahore, Pakistan</p>
+    </footer>
+
+</body>
+</html>
+
